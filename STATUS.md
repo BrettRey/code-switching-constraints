@@ -1,3 +1,27 @@
+---
+slug: code-switching-constraints
+kind: paper
+title: 'Code-switching Constraints: A Functionalist-Bayesian Approach'
+stage: seed
+external: none
+blocked_on: []
+updated: 2026-03-26
+source:
+- STATUS.md
+- PORTFOLIO.md
+- CLAUDE.md
+next_action: Literature review (MLF, FHC, minimalist approaches); corpus investigation of attested switch
+  configurations
+notes: 'STATUS.md header states "Status: Seed" and "Last updated: 2026-01-24," but a later, undated-in-header
+  session-log entry ("### Literature: Many Minds podcast (Frank & Lupyan, 2026-03-26)") was appended without
+  bumping the header date; used 2026-03-26 as the more materially recent date rather than flagging UNCLEAR,
+  since this is an ordinary documentation lag within one file, not a cross-document disagreement. Title
+  is inferred from CLAUDE.md''s "File Structure" block, which names the directory "Code-switching_constraints_A_functionalist-Bayesian_approach/"
+  (stale scaffolding text -- the live directory is `code-switching-constraints`); no explicit "Title:"
+  line exists in either STATUS.md or CLAUDE.md. PORTFOLIO.md:88 flag column reads "No (seed)," consistent
+  with blocked_on: none.'
+---
+
 # STATUS.md - Code-switching constraints
 
 **Created:** 2026-01-24
