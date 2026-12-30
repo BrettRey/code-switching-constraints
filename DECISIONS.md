@@ -6,3 +6,4 @@ Format: `## YYYY-MM-DD` then bullet points with **bold topic** and brief rationa
 
 ---
 
+- **2026-12-30: GitHub repo.** Public, at Brett's direction (new repos default to public). A published article's PDF was removed from the history first.
