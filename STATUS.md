@@ -20,6 +20,12 @@ notes: 'STATUS.md header states "Status: Seed" and "Last updated: 2026-01-24," b
   (stale scaffolding text -- the live directory is `code-switching-constraints`); no explicit "Title:"
   line exists in either STATUS.md or CLAUDE.md. PORTFOLIO.md:88 flag column reads "No (seed)," consistent
   with blocked_on: none.'
+claim:
+  argues: >-
+    Seed: applies the LBC functionalist approach to bilingual code-switching, arguing that
+    gaps are social, not structural.
+  provenance: drafted-from-map
+  claim_updated: 2026-09-04
 ---
 
 # STATUS.md - Code-switching constraints
